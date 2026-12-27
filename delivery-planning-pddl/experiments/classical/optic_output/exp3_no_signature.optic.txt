@@ -1,0 +1,49 @@
+Number of literals: 58
+Constructing lookup tables: [10%] [20%] [30%] [40%] [50%] [60%] [70%] [80%] [90%] [100%]
+Post filtering unreachable actions:  [10%] [20%] [30%] [40%] [50%] [60%] [70%] [80%] [90%] [100%]
+No semaphore facts found, returning
+[01;34mNo analytic limits found, not considering limit effects of goal-only operators[00m
+Initial heuristic = 19.000, admissible cost estimate 0.000
+; No metric specified - using makespan
+
+; Plan found with metric 0.021
+; States evaluated so far: 394
+; States pruned based on pre-heuristic cost lower bound: 0
+; Time 0.12
+0.000: (walk xavier livingstone_tower barony_hall)  [0.001]
+0.000: (walk authur depot barony_hall)  [0.001]
+0.001: (walk xavier barony_hall depot)  [0.001]
+0.001: (board-van authur van_small barony_hall)  [0.001]
+0.002: (drive-van authur van_small barony_hall depot)  [0.001]
+0.002: (board-van xavier van_big depot)  [0.001]
+0.003: (load-van authur van_small depot p1 small_s1)  [0.001]
+0.003: (load-van xavier van_big depot p3 big_s1)  [0.001]
+0.004: (drive-van authur van_small depot tic)  [0.001]
+0.004: (drive-van xavier van_big depot tic)  [0.001]
+0.005: (drive-van authur van_small tic royal_college)  [0.001]
+0.005: (load-van xavier van_big tic p4 big_s2)  [0.001]
+0.006: (unload-van authur van_small royal_college small_s1 p1)  [0.001]
+0.006: (drive-van xavier van_big tic livingstone_tower)  [0.001]
+0.007: (drive-van authur van_small royal_college tic)  [0.001]
+0.007: (drive-van xavier van_big livingstone_tower barony_hall)  [0.001]
+0.008: (unload-van xavier van_big barony_hall big_s2 p4)  [0.001]
+0.009: (load-van xavier van_big barony_hall p2 big_s2)  [0.001]
+0.010: (drive-van xavier van_big barony_hall livingstone_tower)  [0.001]
+0.011: (drive-van xavier van_big livingstone_tower tic)  [0.001]
+0.012: (unload-van xavier van_big tic big_s2 p2)  [0.001]
+0.013: (drive-van authur van_small tic depot)  [0.001]
+0.013: (drive-van xavier van_big tic depot)  [0.001]
+0.014: (leave-van authur van_small depot)  [0.001]
+0.014: (leave-van xavier van_big depot)  [0.001]
+0.015: (board-van authur van_big depot)  [0.001]
+0.016: (drive-van authur van_big depot barony_hall)  [0.001]
+0.017: (drive-van authur van_big barony_hall livingstone_tower)  [0.001]
+0.018: (unload-van authur van_big livingstone_tower big_s1 p3)  [0.001]
+0.019: (drive-van authur van_big livingstone_tower barony_hall)  [0.001]
+0.020: (drive-van authur van_big barony_hall depot)  [0.001]
+0.021: (leave-van authur van_big depot)  [0.001]
+
+ * All goal deadlines now no later than 0.021
+
+Resorting to best-first search
+Running WA* with W = 5.000, not restarting with goal states

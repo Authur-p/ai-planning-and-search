@@ -1,0 +1,207 @@
+Type-checking walk
+...action passes type checking.
+Type-checking board-van
+...action passes type checking.
+Type-checking leave-van
+...action passes type checking.
+Type-checking drive-van
+...action passes type checking.
+Type-checking load-van
+...action passes type checking.
+Type-checking unload-van
+...action passes type checking.
+Checking plan: exp3_no_signature.opt.plan
+Plan to validate:
+
+Plan size: 24
+1:
+(walk xavier livingstone_tower barony_hall)
+ 
+2:
+(board-van xavier van_small barony_hall)
+ 
+3:
+(board-van authur van_big depot)
+ 
+4:
+(load-van authur van_big depot p3 big_s1)
+ 
+5:
+(drive-van authur van_big depot barony_hall)
+ 
+6:
+(load-van authur van_big barony_hall p2 big_s2)
+ 
+7:
+(drive-van authur van_big barony_hall livingstone_tower)
+ 
+8:
+(unload-van authur van_big livingstone_tower big_s1 p3)
+ 
+9:
+(drive-van authur van_big livingstone_tower tic)
+ 
+10:
+(unload-van authur van_big tic big_s2 p2)
+ 
+11:
+(drive-van authur van_big tic depot)
+ 
+12:
+(leave-van authur van_big depot)
+ 
+13:
+(drive-van xavier van_small barony_hall depot)
+ 
+14:
+(load-van xavier van_small depot p1 small_s1)
+ 
+15:
+(drive-van xavier van_small depot tic)
+ 
+16:
+(drive-van xavier van_small tic royal_college)
+ 
+17:
+(unload-van xavier van_small royal_college small_s1 p1)
+ 
+18:
+(drive-van xavier van_small royal_college tic)
+ 
+19:
+(load-van xavier van_small tic p4 small_s1)
+ 
+20:
+(drive-van xavier van_small tic depot)
+ 
+21:
+(drive-van xavier van_small depot barony_hall)
+ 
+22:
+(unload-van xavier van_small barony_hall small_s1 p4)
+ 
+23:
+(drive-van xavier van_small barony_hall depot)
+ 
+24:
+(leave-van xavier van_small depot)
+ 
+
+Plan Validation details
+-----------------------
+
+Checking next happening (time 1)
+Deleting (driver-at xavier livingstone_tower)
+Adding (driver-at xavier barony_hall)
+
+Checking next happening (time 2)
+Deleting (no-driver van_small)
+Deleting (driver-at xavier barony_hall)
+Adding (operating-van xavier van_small)
+
+Checking next happening (time 3)
+Deleting (no-driver van_big)
+Deleting (driver-at authur depot)
+Adding (operating-van authur van_big)
+
+Checking next happening (time 4)
+Deleting (package-at p3 depot)
+Deleting (shelf-empty big_s1)
+Adding (on-shelf p3 big_s1)
+
+Checking next happening (time 5)
+Deleting (van-at van_big depot)
+Adding (van-at van_big barony_hall)
+
+Checking next happening (time 6)
+Deleting (package-at p2 barony_hall)
+Deleting (shelf-empty big_s2)
+Adding (on-shelf p2 big_s2)
+
+Checking next happening (time 7)
+Deleting (van-at van_big barony_hall)
+Adding (van-at van_big livingstone_tower)
+
+Checking next happening (time 8)
+Deleting (on-shelf p3 big_s1)
+Adding (shelf-empty big_s1)
+Adding (package-at p3 livingstone_tower)
+
+Checking next happening (time 9)
+Deleting (van-at van_big livingstone_tower)
+Adding (van-at van_big tic)
+
+Checking next happening (time 10)
+Deleting (on-shelf p2 big_s2)
+Adding (shelf-empty big_s2)
+Adding (package-at p2 tic)
+
+Checking next happening (time 11)
+Deleting (van-at van_big tic)
+Adding (van-at van_big depot)
+
+Checking next happening (time 12)
+Deleting (operating-van authur van_big)
+Adding (driver-at authur depot)
+Adding (no-driver van_big)
+
+Checking next happening (time 13)
+Deleting (van-at van_small barony_hall)
+Adding (van-at van_small depot)
+
+Checking next happening (time 14)
+Deleting (package-at p1 depot)
+Deleting (shelf-empty small_s1)
+Adding (on-shelf p1 small_s1)
+
+Checking next happening (time 15)
+Deleting (van-at van_small depot)
+Adding (van-at van_small tic)
+
+Checking next happening (time 16)
+Deleting (van-at van_small tic)
+Adding (van-at van_small royal_college)
+
+Checking next happening (time 17)
+Deleting (on-shelf p1 small_s1)
+Adding (shelf-empty small_s1)
+Adding (package-at p1 royal_college)
+
+Checking next happening (time 18)
+Deleting (van-at van_small royal_college)
+Adding (van-at van_small tic)
+
+Checking next happening (time 19)
+Deleting (package-at p4 tic)
+Deleting (shelf-empty small_s1)
+Adding (on-shelf p4 small_s1)
+
+Checking next happening (time 20)
+Deleting (van-at van_small tic)
+Adding (van-at van_small depot)
+
+Checking next happening (time 21)
+Deleting (van-at van_small depot)
+Adding (van-at van_small barony_hall)
+
+Checking next happening (time 22)
+Deleting (on-shelf p4 small_s1)
+Adding (shelf-empty small_s1)
+Adding (package-at p4 barony_hall)
+
+Checking next happening (time 23)
+Deleting (van-at van_small barony_hall)
+Adding (van-at van_small depot)
+
+Checking next happening (time 24)
+Deleting (operating-van xavier van_small)
+Adding (driver-at xavier depot)
+Adding (no-driver van_small)
+Plan executed successfully - checking goal
+Plan valid
+Final value: 24 
+
+Successful plans:
+Value: 24
+ exp3_no_signature.opt.plan 24 
+

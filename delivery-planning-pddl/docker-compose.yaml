@@ -1,0 +1,11 @@
+services:
+  optic:
+    build:
+      dockerfile: optic.Dockerfile
+      context: .
+    container_name: "${COMPOSE_PROJECT_NAME}"
+    restart: "always"
+    volumes:
+      - ${DOCUMENT_ROOT-./}:/optic-bin/
+    stdin_open: true 
+    tty: true

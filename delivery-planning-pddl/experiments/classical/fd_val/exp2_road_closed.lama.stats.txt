@@ -1,0 +1,7 @@
+Generated 48 rules.
+[t=0.004846s, 12028 KB] Plan length: 36 step(s).
+[t=0.004846s, 12028 KB] Plan cost: 36
+[t=0.004846s, 12028 KB] Expanded 162 state(s).
+[t=0.004846s, 12028 KB] Generated 1157 state(s).
+[t=0.004846s, 12028 KB] Search time: 0.001676s
+[t=0.004846s, 12028 KB] Total time: 0.004846s

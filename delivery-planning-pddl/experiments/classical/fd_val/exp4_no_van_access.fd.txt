@@ -1,0 +1,4 @@
+No relaxed solution! Generating unsolvable task...
+translate exit code: 0
+Task is provably unsolvable.
+search exit code: 11
